@@ -14,11 +14,16 @@ Method Development & Validation: Ensures accuracy, precision, and reproducibilit
 Quality Control (QC): Detects and quantifies trace-level impurities.
 Stability Studies: Monitors degradation products over time.
 Regulatory Filings: Supports ANDA, dossier, and compliance submissions.
+
 Related Ergocalciferol Impurity Standards
 [Ergocalciferol EP Impurity B](https://aquigenbio.com/product/ergocalciferol-ep-impurity-b/) — A pharmacopeial impurity reference used in Vitamin D₂ analysis.
+
 [Ergocalciferol EP Impurity C](https://aquigenbio.com/product/ergocalciferol-ep-impurity-c/) — Known as Lumisterol, used in photodegradation and analytical studies.
+
 [Ergocalciferol EP Impurity D](https://aquigenbio.com/product/ergocalciferol-ep-impurity-d/) — Iso-Tachysterol impurity standard for method development.
+
 [Ergocalciferol EP Impurity E](https://aquigenbio.com/product/ergocalciferol-ep-impurity-e/) — Tachysterol impurity standard for stability and degradation analysis.
+
 Why Choose AquigenBio for Ergocalciferol Impurities?
 AquigenBio offers a comprehensive range of Ergocalciferol impurity standards manufactured under stringent quality systems. With global shipping, custom synthesis capabilities, and expert technical support, laboratories can rely on timely supply and consistent quality for their analytical needs.
 
